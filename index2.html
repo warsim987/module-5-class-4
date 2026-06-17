@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>JavaScript Error Handling</h2>
+    <p>We use try tags to handle errors in JavaScript</p>
+    <p id="ErrorMessage"></p>
+    <script>
+        try {
+            function add(a, b) {
+                document.write(a + b)
+            }
+            add(7, 8)
+        }
+        catch (Error) {
+            document.getElementById("ErrorMessage").innerHTML = Error.message
+        }
+    </script>
+</body>
+
+</html>

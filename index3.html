@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>JavaScript Arrow Function</h2>
+    <p>This example shows an arrow function with a parameter</p>
+    <input type="number" id="Input">
+    <input type="number" id="Input1">
+    <button onclick="add()">Addition</button>
+    <button onclick="sub()">Subtraction</button>
+    <button onclick="multi()">Multiplication</button>
+    <button onclick="div()">Division</button>
+    <p id="Result"></p>
+    <p id="Result1"></p>
+    <p id="Result2"></p>
+    <p id="Result3"></p>
+    <script>
+        var add = () => document.write(parseInt(document.getElementById("Input").value) + parseInt(document.getElementById("Input1").value))
+        var sub = () => document.write(parseInt(document.getElementById("Input").value) + parseInt(document.getElementById("Input1").value))
+        var multi = () => document.write(parseInt(document.getElementById("Input").value) + parseInt(document.getElementById("Input1").value))
+        var div = () => document.write(parseInt(document.getElementById("Input").value) + parseInt(document.getElementById("Input1").value))
+    </script>
+</body>
+
+</html>
